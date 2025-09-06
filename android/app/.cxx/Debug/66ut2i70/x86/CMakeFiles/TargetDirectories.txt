@@ -1,0 +1,2 @@
+C:/Users/SHINOBI/Desktop/Flutter_projects/first_app/android/app/.cxx/Debug/66ut2i70/x86/CMakeFiles/edit_cache.dir
+C:/Users/SHINOBI/Desktop/Flutter_projects/first_app/android/app/.cxx/Debug/66ut2i70/x86/CMakeFiles/rebuild_cache.dir
